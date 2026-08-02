@@ -5,7 +5,7 @@
   },
   "metadata": {
     "description": "uspecs framework plugins for Codex (development build)",
-    "version": "2.0.0-dev+20260730-1659.514b538b9b99"
+    "version": "2.0.0-dev+20260802-1806.36c831e6f260"
   },
   "plugins": [
     {
