@@ -6,9 +6,9 @@
 > Please report issues and open pull requests at the upstream repository:
 > [https://github.com/untillpro/uspecs](https://github.com/untillpro/uspecs).
 
-- Version: `2.0.0-dev+20260802-1928.0950fd4d8994`
-- Generated at: `2026-08-02T19:28:41Z`
-- Upstream commit: `0950fd4d899404e966f8fa74d5c79b73d74ca657`
+- Version: `2.0.0-dev+20261202-1543.3b8b0a1e9982`
+- Generated at: `2026-12-02T15:43:27Z`
+- Upstream commit: `3b8b0a1e9982be4004a928e5df2748ff168c89f2`
 
 ## Installation
 
